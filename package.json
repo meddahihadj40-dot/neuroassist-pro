@@ -1,0 +1,10 @@
+{
+  "name": "neuroassist-pro-dz",
+  "version": "1.0.0",
+  "description": "NeuroAssist PRO Algérie — Assistant IA Neurochirurgie PWA",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -s -l 3000",
+    "start": "npx serve . -s"
+  }
+}
